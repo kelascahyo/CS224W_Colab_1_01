@@ -10,7 +10,7 @@ import random
 from sklearn.decomposition import PCA
 
 # --- App Configuration & Styling ---
-st.set_page_col_config(
+st.set_page_config(
     page_title="CS224W Colab 1 - Node Embedding Pipeline",
     page_icon="🕸️",
     layout="wide"
